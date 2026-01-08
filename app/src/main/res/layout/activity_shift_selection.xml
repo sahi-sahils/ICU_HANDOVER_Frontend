@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    tools:context=".ShiftSelectionActivity">
+
+    <!-- Top Right Green Corner Shape -->
+    <View
+        android:id="@+id/headerShape"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:background="@drawable/bg_green_corner_shape"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:translationX="60dp"
+        android:translationY="-60dp"/>
+
+    <!-- Back Button -->
+    <ImageView
+        android:id="@+id/btnBack"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@drawable/ic_arrow_back"
+        app:tint="@android:color/black"
+        android:layout_marginTop="32dp"
+        android:layout_marginStart="16dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <!-- Shift Container -->
+    <LinearLayout
+        android:id="@+id/llShiftContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_roster_container"
+        android:layout_margin="32dp"
+        android:padding="24dp"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@id/btnBack"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <Button
+            android:id="@+id/btnMorning"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:backgroundTint="@android:color/white"
+            android:text="MORNING"
+            android:textColor="@android:color/black"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginBottom="24dp"
+            app:cornerRadius="32dp"/>
+
+        <Button
+            android:id="@+id/btnEvening"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:backgroundTint="@android:color/white"
+            android:text="EVENING"
+            android:textColor="@android:color/black"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginBottom="24dp"
+            app:cornerRadius="32dp"/>
+
+        <Button
+            android:id="@+id/btnNight"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:backgroundTint="@android:color/white"
+            android:text="NIGHT"
+            android:textColor="@android:color/black"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            app:cornerRadius="32dp"/>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
